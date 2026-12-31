@@ -8,7 +8,7 @@ Listening, speech recognition and his voice all run on the headset. Only the wor
 
 1. In this repository on GitHub, open Settings, then Pages.
 2. Under Branch, choose `main` and `/ (root)`, then Save.
-3. After a minute or two, the page is at `https://YOUR-NAME.github.io/jarvis-quest/`.
+3. After a minute or two, the page is at (capital J matters) `https://YOUR-NAME.github.io/Jarvis-quest/`.
 
 ## Use it
 
